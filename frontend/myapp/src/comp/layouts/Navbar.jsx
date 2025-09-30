@@ -1,0 +1,20 @@
+import React from 'react'
+import ProfileInfoCard from '../Cards/ProfileInfoCard';
+import { Link } from 'react-router-dom';
+const Navbar = () => {
+  return (
+    <div className='h-16 bg-blue-200 border border-b border-blue-500/60 backdrop-blur-[2px] py-2.5 px-4 md:px-0 sticky top-0 z-30 position'>
+        <div className='container mx-auto flex items-center justify-around gap-75'>
+            <Link to="/dashboard">
+            <h2 className='text-lg md:text-xl font font-medium text-black leading-5'>
+                Interview Prep AI
+            </h2>
+            </Link>
+
+            <ProfileInfoCard/>
+        </div>
+    </div>
+  )
+}
+
+export default Navbar
